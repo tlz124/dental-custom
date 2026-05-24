@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Book an Appointment — Your Dental Practice</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" /><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,700;1,400;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600&family=Courier+Prime:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="Dental_3.css" />
+</head>
+<body>
+  <header class="nav" id="nav">
+    <a href="index.html" class="nav-logo"><span class="logo-icon">&#9670;</span><span>Your Dental Practice</span></a>
+    <nav class="nav-links" aria-label="Main">
+      <a href="services.html">Services</a>
+      <a href="about.html">About</a>
+      <a href="team.html">Our Team</a>
+      <a href="resources.html">Resources</a>
+      <a href="index.html#hours">Hours</a>
+      <a href="booking.html" class="nav-book nav-active-book">Book a Visit</a>
+    </nav>
+    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  </header>
+  <div class="mobile-nav" id="mobileNav">
+    <a href="services.html" class="mn-link">Services</a>
+    <a href="about.html" class="mn-link">About</a>
+    <a href="team.html" class="mn-link">Our Team</a>
+    <a href="resources.html" class="mn-link">Resources</a>
+    <a href="index.html#hours" class="mn-link">Hours &amp; Location</a>
+    <a href="contact.html" class="mn-link">Contact</a>
+    <a href="booking.html" class="mn-link mn-cta">Book a Visit &#9670;</a>
+    <div class="mn-social">
+      <a href="#" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" width="20" height="20"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+      <a href="#" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" width="20" height="20"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+    </div>
+  </div>
+
+  <section class="page-hero page-hero-short">
+    <div class="page-hero-bg"><img src="kari-bjorn-photography-Fdku_oMrDvk-unsplash.jpg" alt="Book an appointment" /><div class="hero-scrim"></div></div>
+    <div class="page-hero-content">
+      <p class="eyebrow reveal">Schedule Online</p>
+      <h1 class="hero-title reveal" data-delay="80">Book Your Visit</h1>
+      <p class="hero-sub reveal" data-delay="160">Choose your service, pick a time, and we'll take it from there.</p>
+    </div>
+  </section>
+
+  <section class="booking-section">
+    <div class="container">
+
+      <!-- Progress bar -->
+      <div class="booking-progress">
+        <div class="bp-step active" id="bpStep1"><span class="bp-num">1</span><span class="bp-label">Service</span></div>
+        <div class="bp-line"></div>
+        <div class="bp-step" id="bpStep2"><span class="bp-num">2</span><span class="bp-label">Date &amp; Time</span></div>
+        <div class="bp-line"></div>
+        <div class="bp-step" id="bpStep3"><span class="bp-num">3</span><span class="bp-label">Your Info</span></div>
+      </div>
+
+      <!-- Step 1: Service -->
+      <div class="booking-step" id="bookStep1">
+        <h2 class="booking-step-title">What brings you in?</h2>
+        <div class="service-picker">
+          <button class="svc-pick" data-svc="Cosmetic Dentistry">
+            <span class="svc-pick-icon">&#9670;</span>
+            <strong>Cosmetic Dentistry</strong>
+            <span>Veneers, bonding, smile design</span>
+          </button>
+          <button class="svc-pick" data-svc="Dental Implants">
+            <span class="svc-pick-icon">&#9670;</span>
+            <strong>Dental Implants</strong>
+            <span>Permanent tooth replacement</span>
+          </button>
+          <button class="svc-pick" data-svc="Clear Aligners">
+            <span class="svc-pick-icon">&#9670;</span>
+            <strong>Clear Aligners</strong>
+            <span>Discreet teeth straightening</span>
+          </button>
+          <button class="svc-pick" data-svc="Teeth Whitening">
+            <span class="svc-pick-icon">&#9670;</span>
+            <strong>Teeth Whitening</strong>
+            <span>Professional in-office whitening</span>
+          </button>
+          <button class="svc-pick" data-svc="Restorative Care">
+            <span class="svc-pick-icon">&#9670;</span>
+            <strong>Restorative Care</strong>
+            <span>Crowns, fillings, root canals</span>
+          </button>
+          <button class="svc-pick" data-svc="Preventive Hygiene">
+            <span class="svc-pick-icon">&#9670;</span>
+            <strong>Preventive Hygiene</strong>
+            <span>Cleaning, exam, X-rays</span>
+          </button>
+          <button class="svc-pick" data-svc="New Patient Exam">
+            <span class="svc-pick-icon">&#9670;</span>
+            <strong>New Patient Exam</strong>
+            <span>First visit comprehensive exam</span>
+          </button>
+          <button class="svc-pick" data-svc="Emergency Visit">
+            <span class="svc-pick-icon">&#9670;</span>
+            <strong>Emergency Visit</strong>
+            <span>Urgent dental care</span>
+          </button>
+        </div>
+        <div class="booking-nav-row">
+          <span></span>
+          <button class="btn btn-gold" id="toStep2" disabled>Next: Choose a Time &rarr;</button>
+        </div>
+      </div>
+
+      <!-- Step 2: Date & Time -->
+      <div class="booking-step hidden" id="bookStep2">
+        <h2 class="booking-step-title">Pick a date and time</h2>
+        <div class="cal-wrap">
+          <div class="cal-panel">
+            <div class="cal-header">
+              <button class="cal-nav" id="calPrev">&#8592;</button>
+              <span class="cal-month" id="calMonth"></span>
+              <button class="cal-nav" id="calNext">&#8594;</button>
+            </div>
+            <div class="cal-grid" id="calGrid"></div>
+          </div>
+          <div class="time-panel">
+            <p class="time-panel-label">Available times <span id="selectedDateLabel"></span></p>
+            <div class="time-slots" id="timeSlots">
+              <p class="time-placeholder">Select a date to see available times.</p>
+            </div>
+          </div>
+        </div>
+        <div class="booking-nav-row">
+          <button class="btn btn-outline" id="backToStep1">&larr; Back</button>
+          <button class="btn btn-gold" id="toStep3" disabled>Next: Your Info &rarr;</button>
+        </div>
+      </div>
+
+      <!-- Step 3: Contact Info -->
+      <div class="booking-step hidden" id="bookStep3">
+        <h2 class="booking-step-title">Almost done — just a few details</h2>
+        <div class="booking-summary" id="bookingSummary"></div>
+        <form class="booking-form" id="bookingForm" novalidate>
+          <div class="frow">
+            <div class="fgroup"><label for="bfname">First Name <span class="req">*</span></label><input type="text" id="bfname" placeholder="Jane" required autocomplete="given-name" /></div>
+            <div class="fgroup"><label for="blname">Last Name <span class="req">*</span></label><input type="text" id="blname" placeholder="Doe" required autocomplete="family-name" /></div>
+          </div>
+          <div class="fgroup"><label for="bemail">Email <span class="req">*</span></label><input type="email" id="bemail" placeholder="jane@example.com" required autocomplete="email" /></div>
+          <div class="fgroup"><label for="bphone">Phone <span class="req">*</span></label><input type="tel" id="bphone" placeholder="(555) 000-0000" required autocomplete="tel" /></div>
+          <div class="fgroup"><label for="bnotes">Notes for the doctor (optional)</label><textarea id="bnotes" rows="3" placeholder="Anything we should know before your visit…"></textarea></div>
+          <div class="fgroup fgroup-check">
+            <label class="check-label"><input type="checkbox" id="bnewpatient" /> I am a new patient</label>
+            <label class="check-label"><input type="checkbox" id="binsurance" /> I have dental insurance</label>
+          </div>
+          <div class="booking-nav-row">
+            <button type="button" class="btn btn-outline" id="backToStep2">&larr; Back</button>
+            <button type="submit" class="btn btn-gold">Confirm Appointment &#9670;</button>
+          </div>
+        </form>
+      </div>
+
+      <!-- Confirmation -->
+      <div class="booking-step hidden" id="bookConfirm">
+        <div class="confirm-card">
+          <div class="confirm-icon">&#10003;</div>
+          <h2>You're all set!</h2>
+          <p>We've received your appointment request and will confirm within one business day via email or phone.</p>
+          <div class="confirm-details" id="confirmDetails"></div>
+          <div class="confirm-actions">
+            <a href="intake.html" class="btn btn-gold">Complete Intake Form</a>
+            <a href="index.html" class="btn btn-outline">Back to Home</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand"><div class="footer-logo"><span class="logo-icon">&#9670;</span> Your Dental Practice</div><p>Exceptional Care, Every Visit.</p></div>
+      <nav class="footer-nav" aria-label="Footer"><a href="services.html">Services</a><a href="about.html">About</a><a href="team.html">Team</a><a href="resources.html">Resources</a><a href="contact.html">Contact</a></nav>
+      <div class="footer-social"><a href="#" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" width="18" height="18"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a><a href="#" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" width="18" height="18"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a></div>
+    </div>
+    <div class="footer-bottom"><p>© 2026 Your Dental Practice &nbsp;·&nbsp; All Rights Reserved &nbsp;·&nbsp; <a href="tel:+15550000000">(555) 000-0000</a></p></div>
+  </footer>
+  <script src="Dental_3.js"></script>
+</body>
+</html>

@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Your Dental Practice — Exceptional Care, Every Visit</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,700;1,400;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600&family=Courier+Prime:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="Dental_3.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <header class="nav" id="nav">
+    <a href="index.html" class="nav-logo"><span class="logo-icon">&#9670;</span><span>Your Dental Practice</span></a>
+    <nav class="nav-links" aria-label="Main">
+      <a href="services.html">Services</a>
+      <a href="about.html">About</a>
+      <a href="team.html">Our Team</a>
+      <a href="resources.html">Resources</a>
+      <a href="index.html#hours">Hours</a>
+      <a href="booking.html" class="nav-book">Book a Visit</a>
+    </nav>
+    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  </header>
+  <div class="mobile-nav" id="mobileNav">
+    <a href="services.html" class="mn-link">Services</a>
+    <a href="about.html" class="mn-link">About</a>
+    <a href="team.html" class="mn-link">Our Team</a>
+    <a href="resources.html" class="mn-link">Resources</a>
+    <a href="index.html#hours" class="mn-link">Hours &amp; Location</a>
+    <a href="contact.html" class="mn-link">Contact</a>
+    <a href="booking.html" class="mn-link mn-cta">Book a Visit &#9670;</a>
+    <div class="mn-social">
+      <a href="#" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" width="20" height="20"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+      <a href="#" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" width="20" height="20"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+      <a href="#" target="_blank" rel="noopener" aria-label="Google"><svg viewBox="0 0 24 24" width="20" height="20"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/></svg></a>
+    </div>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero-img-wrap"><img src="laurent-yasiel-607-cXjrge4-unsplash.jpg" alt="Your dental team" class="hero-img" /><div class="hero-scrim"></div></div>
+    <div class="hero-content">
+      <p class="hero-tag reveal">&#9670; Exceptional Dental Care</p>
+      <h1 class="hero-title reveal" data-delay="120">Your Best Smile<br /><em>Starts Here.</em></h1>
+      <p class="hero-sub reveal" data-delay="240">Modern dentistry delivered with precision, warmth, and genuine care for every patient who walks through our door.</p>
+      <div class="hero-ctas reveal" data-delay="360">
+        <a href="booking.html" class="btn btn-gold">Book a Visit</a>
+        <a href="services.html" class="btn btn-outline">Our Services</a>
+      </div>
+    </div>
+    <div class="hero-stats reveal" data-delay="480">
+      <div class="hstat"><span class="hstat-n" data-target="2000">0</span><sup>+</sup><p>Smiles Transformed</p></div>
+      <div class="hstat-div"></div>
+      <div class="hstat"><span class="hstat-n" data-target="15">0</span><sup> yrs</sup><p>of Excellence</p></div>
+      <div class="hstat-div"></div>
+      <div class="hstat"><span class="hstat-n" data-target="98">0</span><sup>%</sup><p>Patient Satisfaction</p></div>
+    </div>
+  </section>
+
+  <!-- MARQUEE -->
+  <div class="marquee-bar" aria-hidden="true"><div class="marquee-inner"><span>Cosmetic Dentistry</span><span class="sep">&#9670;</span><span>Dental Implants</span><span class="sep">&#9670;</span><span>Clear Aligners</span><span class="sep">&#9670;</span><span>Teeth Whitening</span><span class="sep">&#9670;</span><span>Veneers</span><span class="sep">&#9670;</span><span>Root Canal Therapy</span><span class="sep">&#9670;</span><span>Preventive Care</span><span class="sep">&#9670;</span><span>Emergency Dentistry</span><span class="sep">&#9670;</span><span>Cosmetic Dentistry</span><span class="sep">&#9670;</span><span>Dental Implants</span><span class="sep">&#9670;</span><span>Clear Aligners</span><span class="sep">&#9670;</span><span>Teeth Whitening</span><span class="sep">&#9670;</span><span>Veneers</span><span class="sep">&#9670;</span><span>Root Canal Therapy</span><span class="sep">&#9670;</span><span>Preventive Care</span><span class="sep">&#9670;</span><span>Emergency Dentistry</span><span class="sep">&#9670;</span></div></div>
+
+  <!-- SERVICES PREVIEW -->
+  <section class="services" id="services">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow reveal">What We Offer</p>
+        <h2 class="section-title reveal" data-delay="80">Comprehensive Care<br /><em>Tailored to You</em></h2>
+        <p class="section-sub reveal" data-delay="160">From your first cleaning to a complete smile transformation — we have the expertise and technology to take you there.</p>
+      </div>
+      <div class="services-grid">
+        <div class="scard reveal"><div class="scard-num">01</div><h3>Cosmetic Dentistry</h3><p>Veneers, bonding, and full smile design crafted to complement your face and reflect your personality.</p></div>
+        <div class="scard reveal" data-delay="80"><div class="scard-num">02</div><h3>Dental Implants</h3><p>Permanent, natural-looking replacements anchored to the jawbone — the gold standard for missing teeth.</p></div>
+        <div class="scard reveal" data-delay="160"><div class="scard-num">03</div><h3>Clear Aligners</h3><p>Discreet orthodontic correction with custom-fitted transparent trays. Straighten your smile without the metal.</p></div>
+        <div class="scard reveal" data-delay="240"><div class="scard-num">04</div><h3>Teeth Whitening</h3><p>Professional in-office whitening for dramatic, lasting results — up to 8 shades brighter in a single visit.</p></div>
+        <div class="scard reveal" data-delay="320"><div class="scard-num">05</div><h3>Restorative Care</h3><p>Crowns, bridges, fillings, and root canal therapy that restore full function and a natural appearance.</p></div>
+        <div class="scard reveal" data-delay="400"><div class="scard-num">06</div><h3>Preventive Hygiene</h3><p>Routine cleanings, digital X-rays, and oral cancer screenings to keep your mouth healthy for a lifetime.</p></div>
+      </div>
+      <div class="section-cta reveal" data-delay="200"><a href="services.html" class="btn btn-gold">View All Services</a></div>
+    </div>
+  </section>
+
+  <!-- FEATURE SPLIT -->
+  <section class="feature-split">
+    <div class="fs-img-col"><img src="caroline-lm-QA9fRIi6sFw-unsplash.jpg" alt="Dentist consulting with patient" loading="lazy" /></div>
+    <div class="fs-content">
+      <p class="eyebrow reveal">Our Approach</p>
+      <h2 class="section-title reveal" data-delay="80">We Explain Everything.<br /><em>Rush Nothing.</em></h2>
+      <p class="body-text reveal" data-delay="160">We believe dentistry works better when patients feel informed and in control. Before any procedure, we walk you through what's happening, what to expect, and why it matters. No surprises. No pressure.</p>
+      <p class="body-text reveal" data-delay="240">Our practice is built around three things: clinical precision, honest communication, and a calm environment that actually makes you want to come back.</p>
+      <a href="about.html" class="btn btn-gold reveal" data-delay="320">Meet the Team</a>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials" id="testimonials">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow reveal">Patient Stories</p>
+        <h2 class="section-title reveal" data-delay="80">What Our Patients Say</h2>
+      </div>
+      <div class="tgrid">
+        <div class="tcard reveal">
+          <div class="tcard-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p>"I've been coming here for years and have never felt rushed or talked down to. Every visit feels genuinely personal. My teeth have never been healthier."</p>
+          <div class="tcard-attr"><span class="tcard-name">Maria R.</span><span class="tcard-service">Preventive Care Patient</span></div>
+        </div>
+        <div class="tcard reveal" data-delay="100">
+          <div class="tcard-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p>"My veneers look completely natural. Multiple people have asked if my teeth are just naturally perfect. I couldn't be happier with the result."</p>
+          <div class="tcard-attr"><span class="tcard-name">James T.</span><span class="tcard-service">Cosmetic Dentistry Patient</span></div>
+        </div>
+        <div class="tcard reveal" data-delay="200">
+          <div class="tcard-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p>"As someone with serious dental anxiety, I genuinely can't believe how at ease I feel here. The sedation option was a game-changer for me."</p>
+          <div class="tcard-attr"><span class="tcard-name">Anika L.</span><span class="tcard-service">Dental Implant Patient</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section class="gallery" id="gallery">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow reveal">Our Practice</p>
+        <h2 class="section-title reveal" data-delay="80">A Space Designed<br /><em>for Comfort</em></h2>
+      </div>
+    </div>
+    <div class="gallery-grid">
+      <div class="gitem reveal"><img src="benyamin-bohlouli-e7MJLM5VGjY-unsplash.jpg" alt="Modern dental operatory" loading="lazy" /><div class="gitem-label">Modern Operatories</div></div>
+      <div class="gitem reveal" data-delay="100"><img src="kari-bjorn-photography-Fdku_oMrDvk-unsplash.jpg" alt="Clean dental suite" loading="lazy" /><div class="gitem-label">Pristine Facilities</div></div>
+      <div class="gitem reveal" data-delay="200"><img src="atikah-akhtar-XJptUS8nbhs-unsplash.jpg" alt="Bright dental room" loading="lazy" /><div class="gitem-label">Welcoming Environment</div></div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="faq" id="faq">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow reveal">Common Questions</p>
+        <h2 class="section-title reveal" data-delay="80">Everything You Want<br /><em>to Know First</em></h2>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item reveal">
+          <button class="faq-q" aria-expanded="false">Do you accept dental insurance?<span class="faq-icon">&#9670;</span></button>
+          <div class="faq-a"><p>We work with most major dental insurance providers and will verify your benefits before your visit. For patients without insurance, we offer flexible payment plans and can walk you through all available options.</p></div>
+        </div>
+        <div class="faq-item reveal" data-delay="60">
+          <button class="faq-q" aria-expanded="false">What should I expect on my first visit?<span class="faq-icon">&#9670;</span></button>
+          <div class="faq-a"><p>Your first visit typically includes a comprehensive exam, digital X-rays, and a cleaning. We'll take time to understand your dental history, discuss any concerns, and create a personalized care plan. Plan for about 60–90 minutes.</p></div>
+        </div>
+        <div class="faq-item reveal" data-delay="120">
+          <button class="faq-q" aria-expanded="false">Do you offer sedation for anxious patients?<span class="faq-icon">&#9670;</span></button>
+          <div class="faq-a"><p>Yes. We offer nitrous oxide (laughing gas) and oral sedation options for patients who experience dental anxiety. We'll discuss the right option for you during your consultation — your comfort is always the priority.</p></div>
+        </div>
+        <div class="faq-item reveal" data-delay="180">
+          <button class="faq-q" aria-expanded="false">How often should I come in for a cleaning?<span class="faq-icon">&#9670;</span></button>
+          <div class="faq-a"><p>For most patients, we recommend a professional cleaning every six months. However, patients with a history of gum disease or other conditions may benefit from more frequent visits — we'll advise you based on your specific situation.</p></div>
+        </div>
+        <div class="faq-item reveal" data-delay="240">
+          <button class="faq-q" aria-expanded="false">Are cosmetic procedures painful?<span class="faq-icon">&#9670;</span></button>
+          <div class="faq-a"><p>Most cosmetic procedures — including veneers, whitening, and bonding — involve minimal to no discomfort. We use effective local anesthesia for any procedure that requires it, and we'll always check in with you throughout to make sure you're comfortable.</p></div>
+        </div>
+        <div class="faq-item reveal" data-delay="300">
+          <button class="faq-q" aria-expanded="false">Do you see children?<span class="faq-icon">&#9670;</span></button>
+          <div class="faq-a"><p>Yes, we welcome patients of all ages. We believe starting good dental habits early makes a lifetime of difference. Our team is experienced in making younger patients feel relaxed and comfortable from their very first visit.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOURS -->
+  <section class="hours" id="hours">
+    <div class="container">
+      <div class="hours-inner">
+        <div class="hours-left">
+          <p class="eyebrow reveal">Find Us</p>
+          <h2 class="section-title reveal" data-delay="80">Hours &amp;<br /><em>Location</em></h2>
+          <div class="hours-table reveal" data-delay="160">
+            <div class="hrow"><span>Monday – Friday</span><span class="ht">8:00 am – 6:00 pm</span></div>
+            <div class="hrow"><span>Saturday</span><span class="ht">9:00 am – 3:00 pm</span></div>
+            <div class="hrow closed"><span>Sunday</span><span class="ht">Closed</span></div>
+          </div>
+          <div class="location-list reveal" data-delay="240">
+            <div class="loc-row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" width="18" height="18"><path d="M12 21C12 21 5 13.5 5 8.5a7 7 0 0 1 14 0c0 5-7 12.5-7 12.5z"/><circle cx="12" cy="8.5" r="2.5"/></svg><div><strong>Address</strong><p>123 Main Street, Suite 100<br />Your City, ST 00000</p></div></div>
+            <div class="loc-row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" width="18" height="18"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.4 2 2 0 0 1 3.6 1.22h3a2 2 0 0 1 2 1.72 12.05 12.05 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 8.96a16 16 0 0 0 6.13 6.13l.96-.94a2 2 0 0 1 2.11-.45 12.05 12.05 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg><div><strong>Phone</strong><a href="tel:+15550000000" class="phone-link">(555) 000-0000</a></div></div>
+            <div class="loc-row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" width="18" height="18"><rect x="2" y="4" width="20" height="16" rx="2"/><polyline points="2,4 12,13 22,4"/></svg><div><strong>Email</strong><a href="mailto:hello@yourpractice.com" class="phone-link">hello@yourpractice.com</a></div></div>
+          </div>
+        </div>
+        <div class="map-col reveal" data-delay="160">
+          <div class="map-wrap">
+            <iframe title="Practice Location" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.9663095343073!2d-73.98823492357275!3d40.757977571392!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c25855c6480299%3A0x55194ec5a1ae072e!2sTimes+Square!5e0!3m2!1sen!2sus!4v1700000000000" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            <a href="https://maps.google.com" target="_blank" rel="noopener noreferrer" class="directions-btn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="14" height="14"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg>Get Directions</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand"><div class="footer-logo"><span class="logo-icon">&#9670;</span> Your Dental Practice</div><p>Exceptional Care, Every Visit.</p></div>
+      <nav class="footer-nav" aria-label="Footer"><a href="services.html">Services</a><a href="about.html">About</a><a href="team.html">Team</a><a href="resources.html">Resources</a><a href="index.html#hours">Hours</a><a href="booking.html">Book</a></nav>
+      <div class="footer-social">
+        <a href="#" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" width="18" height="18"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+        <a href="#" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" width="18" height="18"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+        <a href="#" target="_blank" rel="noopener" aria-label="Google"><svg viewBox="0 0 24 24" width="18" height="18"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/></svg></a>
+      </div>
+    </div>
+    <div class="footer-bottom"><p>© 2026 Your Dental Practice &nbsp;·&nbsp; All Rights Reserved &nbsp;·&nbsp; <a href="tel:+15550000000">(555) 000-0000</a></p></div>
+  </footer>
+  <script src="Dental_3.js"></script>
+</body>
+</html>
